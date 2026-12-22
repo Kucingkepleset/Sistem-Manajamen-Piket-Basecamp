@@ -1,0 +1,9 @@
+{
+  "require": {
+    "php": ">=8.1",
+    "ext-fileinfo": "*",
+    "ext-openssl": "*",
+    "ext-pdo_mysql": "*",
+    "phpmailer/phpmailer": "^6.9"
+  }
+}

@@ -1,0 +1,7 @@
+.git
+.gitignore
+.env
+vendor/
+uploads/*
+!uploads/.gitkeep
+README.md
